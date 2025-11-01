@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  @apply transition-transform duration-200 active:scale-95;
+  touch-action: manipulation;
+}
+
+input {
+  touch-action: manipulation;
+}
+
+/* Smooth transitions for react-beautiful-dnd placeholder */
+[data-rbd-placeholder-context-id] {
+  transition: height 0.15s ease-out;
+  background-color: transparent;
+}
